@@ -1,5 +1,13 @@
 # MessagePlugin
 
+## Original project
+
+- Original repository: https://svn.code.sf.net/p/mp-plugins/code/trunk/plugins/MessagePlugin/
+- Original author(s): and-81
+- Licence: No licence file in the fetched source; all rights remain with the author.
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Process plugin for MediaPortal 1.39 that bridges external Windows messages (`WM_APP` 0x8000, `WParam` 0x18, `LParam` = remote button code) into the MediaPortal input handler.
 
 ## Package
